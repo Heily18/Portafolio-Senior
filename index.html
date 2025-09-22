@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portafolio de Heily</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Dancing+Script:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <span class="logo-icon">🌸</span>
+      <span class="logo-text">Heily López</span>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#sobre-mi">Sobre mí</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#habilidades">Habilidades</a></li>
+        <li><a href="#testimonios">Testimonios</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Página de Inicio -->
+    <section id="inicio" class="section hero-section">
+      <div class="hello-kitty-avatar">
+        <img src="hello-kitty.png" alt="Hello Kitty" class="avatar-image">
+        <div class="avatar-speech-bubble">
+          <p>¡Hola! Soy Hello Kitty y te voy a presentar a mi amiga Heily!</p>
+        </div>
+      </div>
+      
+      <div class="hero-content">
+        <h1 class="animated-title">
+          <span class="letter">¡</span>
+          <span class="letter">H</span>
+          <span class="letter">o</span>
+          <span class="letter">l</span>
+          <span class="letter">a</span>
+          <span class="letter">!</span>
+          <br>
+          <span class="letter">S</span>
+          <span class="letter">o</span>
+          <span class="letter">y</span>
+          <span class="letter"> </span>
+          <span class="letter">H</span>
+          <span class="letter">e</span>
+          <span class="letter">i</span>
+          <span class="letter">l</span>
+          <span class="letter">y</span>
+        </h1>
+        
+        <p class="hero-description">
+          Desarrolladora creativa y diseñadora apasionada por crear experiencias digitales únicas y memorables
+        </p>
+        
+        <div class="cta-buttons">
+          <button class="cta-button primary" onclick="scrollToSection('sobre-mi')">
+            Conoce más sobre mí
+          </button>
+          <button class="cta-button secondary" onclick="scrollToSection('proyectos')">
+            Ver mis proyectos
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Sobre Mí -->
+    <section id="sobre-mi" class="section about-section">
+      <div class="hello-kitty-avatar">
+        <img src="hello-kitty.png" alt="Hello Kitty" class="avatar-image">
+        <div class="avatar-speech-bubble">
+          <p>¡Ahora te cuento todo sobre Heily! 🌸</p>
+        </div>
+      </div>
+      
+      <div class="about-content">
+        <h2 class="section-title">Sobre Mí</h2>
+        
+        <div class="about-grid">
+          <div class="about-card">
+            <div class="card-icon">💻</div>
+            <h3>Desarrollo Web</h3>
+            <p>Me encanta crear sitios web hermosos y funcionales que combinen tecnología con creatividad.</p>
+          </div>
+          
+          <div class="about-card">
+            <div class="card-icon">🎨</div>
+            <h3>Diseño UI/UX</h3>
+            <p>Diseño experiencias de usuario intuitivas y atractivas que deleiten a los usuarios.</p>
+          </div>
+          
+          <div class="about-card">
+            <div class="card-icon">⚡</div>
+            <h3>Animaciones</h3>
+            <p>Creo animaciones fluidas y creativas que dan vida a los proyectos digitales.</p>
+          </div>
+          
+          <div class="about-card">
+            <div class="card-icon">🌸</div>
+            <h3>Creatividad</h3>
+            <p>Mi pasión por Hello Kitty me inspira a crear diseños únicos y memorables.</p>
+          </div>
+        </div>
+        
+        <div class="personal-info">
+          <h3>Un poco más sobre mí...</h3>
+          <p>Soy una desarrolladora apasionada por la tecnología y el diseño. Me encanta combinar funcionalidad con belleza en cada proyecto que realizo. Mi amor por Hello Kitty me inspira a crear diseños únicos y memorables que traen alegría a las personas.</p>
+          <p>Cuando no estoy programando, me gusta explorar nuevas tendencias de diseño, aprender nuevas tecnologías y, por supuesto, coleccionar productos de Hello Kitty! 🎀</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Proyectos -->
+    <section id="proyectos" class="section">
+      <div class="hello-kitty-avatar">
+        <img src="hello-kitty.png" alt="Hello Kitty" class="avatar-image">
+        <div class="avatar-speech-bubble">
+          <p>¡Mira los increíbles proyectos de Heily! ✨</p>
+        </div>
+      </div>
+      
+      <h2>Proyectos</h2>
+      <div class="proyectos-lista">
+        <div class="proyecto">
+          <img src="https://images.pexels.com/photos/3183150/pexels-photo-3183150.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Proyecto 1">
+          <h3>Proyecto Destacado</h3>
+          <p>Descripción breve del proyecto creativo y profesional.</p>
+        </div>
+        <div class="proyecto">
+          <img src="https://images.pexels.com/photos/3183153/pexels-photo-3183153.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Proyecto 2">
+          <h3>Proyecto Innovador</h3>
+          <p>Descripción de un proyecto innovador con enfoque en la experiencia del usuario.</p>
+        </div>
+        <div class="proyecto">
+          <img src="https://images.pexels.com/photos/3184291/pexels-photo-3184291.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=1" alt="Proyecto 3">
+          <h3>Proyecto Creativo</h3>
+          <p>Descripción de un proyecto que demuestra creatividad y habilidades técnicas.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección Habilidades -->
+    <section id="habilidades" class="section">
+      <div class="hello-kitty-avatar">
+        <img src="hello-kitty.png" alt="Hello Kitty" class="avatar-image">
+        <div class="avatar-speech-bubble">
+          <p>¡Heily tiene muchas habilidades increíbles! 🌟</p>
+        </div>
+      </div>
+      
+      <h2>Habilidades</h2>
+      <ul class="habilidades-lista">
+        <li>💻 Desarrollo Web</li>
+        <li>🎨 Diseño UI/UX</li>
+        <li>⚡ Animaciones Creativas</li>
+        <li>🌸 Creatividad</li>
+      </ul>
+    </section>
+
+    <!-- Sección Testimonios -->
+    <section id="testimonios" class="section">
+      <div class="hello-kitty-avatar">
+        <img src="hello-kitty.png" alt="Hello Kitty" class="avatar-image">
+        <div class="avatar-speech-bubble">
+          <p>¡Escucha lo que dicen sobre Heily! 💕</p>
+        </div>
+      </div>
+      
+      <h2>Testimonios</h2>
+      <div class="testimonios-lista">
+        <blockquote>
+          <p>"Heily transforma ideas en experiencias hermosas y funcionales. ¡100% recomendada!"</p>
+          <cite>— Cliente Feliz</cite>
+        </blockquote>
+        <!-- Puedes agregar más testimonios aquí -->
+      </div>
+    </section>
+
+    <!-- Sección Contacto -->
+    <section id="contacto" class="section">
+      <div class="hello-kitty-avatar">
+        <img src="hello-kitty.png" alt="Hello Kitty" class="avatar-image">
+        <div class="avatar-speech-bubble">
+          <p>¡Contáctanos! Estaremos felices de ayudarte! 📧</p>
+        </div>
+      </div>
+      
+      <h2>Contacto</h2>
+      <form id="contacto-form">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu email" required>
+        <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar ✉️</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>Hecho con <span style="color: #ffb6d5;">♥</span> por Heily López</p>
+  </footer>
+
+  <!-- Chat Widget de IA -->
+  <div class="chat-widget" id="chatWidget">
+    <!-- Botón flotante del chat -->
+    <div class="chat-button" id="chatButton">
+      <div class="chat-icon">🤖</div>
+      <div class="chat-pulse"></div>
+    </div>
+    
+    <!-- Ventana del chat -->
+    <div class="chat-window" id="chatWindow">
+      <div class="chat-header">
+        <div class="chat-avatar">
+          <span class="ai-avatar">🌸</span>
+        </div>
+        <div class="chat-info">
+          <h3>Asistente IA</h3>
+          <span class="status">En línea</span>
+        </div>
+        <button class="close-chat" id="closeChat">×</button>
+      </div>
+      
+      <div class="chat-messages" id="chatMessages">
+        <div class="message bot-message">
+          <div class="message-avatar">🌸</div>
+          <div class="message-content">
+            <p>¡Hola! Soy tu asistente IA personal. ¿En qué puedo ayudarte hoy? 💕</p>
+            <span class="message-time">Ahora</span>
+          </div>
+        </div>
+      </div>
+      
+      <div class="chat-input-container">
+        <input type="text" id="chatInput" placeholder="Escribe tu mensaje..." maxlength="500">
+        <button class="send-button" id="sendButton">
+          <span>💌</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> 
